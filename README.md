@@ -4,7 +4,7 @@
 This Python program allows users to manage their investments by adding, viewing, and deleting entries. Investments are stored in a dictionary with details including the name/type, total cost, and date of expenditure. The program runs in a loop until the user chooses to exit.
 
 ## Features
-- Add Investment: Input the name, amount, and date to add a new investment.
+- Add Investment: Input the name (type), amount, and date to add an investment. 
 - View Investments: Display all current investments in a tabular format using the `tabulate` library.
 - Delete Investment: Remove an investment by name; handles cases where the investment is not found.
 - Exit Program: Safely exit the application.
